@@ -4,6 +4,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// Angle: immortal is not invincible — one bottle buys the vampire his first beach day.
 const LINE =
   "You're immortal, vampire, not invincible \u2014 one bottle of sunscreen and eternity finally gets a beach day.";
 
